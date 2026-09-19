@@ -1,4 +1,4 @@
-package model
+package models
 
 import(
 	"gorm.io/gorm"
@@ -6,7 +6,7 @@ import(
 
 type URL struct{
 	gorm.Model
-
+	
 	OriginalUrl string `gorm:"not null"`
 	ShortCode string `gorm:"unique index"`
 	CustomCode string

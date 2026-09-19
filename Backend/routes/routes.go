@@ -11,5 +11,5 @@ func RegisterRoutes(router *gin.Engine, database *gorm.DB){
 
 	router.GET("/hello", handlers.HandleHello())
 	router.GET("/links", handlers.GetUrls(database))
-	router.
+	router.POST("/short", handlers.HandleRandomSlug(database ))
 }
